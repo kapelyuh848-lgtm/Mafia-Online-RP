@@ -37,11 +37,11 @@ The project is currently in active development.
 
 ## Screenshots
 
-| Vehicle yard | New Ark |
+| Morello Family | Rental Apartments |
 | :---: | :---: |
-| ![Vehicle yard](screenshot-01.png) | ![New Ark](screenshot-03.png) |
-| **Downtown Lost Heaven** | **Player interface** |
-| ![Downtown Lost Heaven](screenshot-04.png) | ![Player interface](screenshot-05.png) |
+| ![Morello Family](screenshot-01.png) | ![Rental Apartments](screenshot-03.png) |
+| **BOI Office** | **Menu** |
+| ![BOI Office](screenshot-04.png) | ![Menu](screenshot-05.png) |
 
 ---
 
